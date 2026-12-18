@@ -1,0 +1,37 @@
+! Title: YouTube (iOS app) telemetry & ad blocklist
+! Source: extracted from com.google.ios.youtube container
+! For AdGuard Home / AdGuard Pro. Blocks Google ad/analytics/measurement
+! telemetry only. Does NOT block YouTube playback, login, thumbnails, or search.
+!
+! NOTE: DNS blocking does NOT remove in-stream (pre/mid-roll) video ads —
+! those are served from googlevideo.com, the same host as the video itself.
+! This kills tracking, measurement pings, and banner/promo ad calls.
+!
+! --- Google app analytics / measurement (Firebase/GMP) ---
+||app-measurement.com^
+||google-analytics.com^
+||www.google-analytics.com^
+||ssl.google-analytics.com^
+||www.googletagmanager.com^
+||googletagmanager.com^
+||gtm-msr.appspot.com^
+||csp.withgoogle.com^
+! --- DoubleClick (ads + measurement) ---
+||doubleclick.net^
+||ad.doubleclick.net^
+||ads.doubleclick.net^
+||stats.g.doubleclick.net^
+||googleads.g.doubleclick.net^
+||securepubads.g.doubleclick.net^
+||pubads.g.doubleclick.net^
+||td.doubleclick.net^
+||fls.doubleclick.net^
+! --- Google ad serving ---
+||pagead2.googlesyndication.com^
+||tpc.googlesyndication.com^
+||ade.googlesyndication.com^
+||adservice.google.com^
+||googleadservices.com^
+||www.googleadservices.com^
+||www.googletagservices.com^
+||www.merchant-center-analytics.goog^
